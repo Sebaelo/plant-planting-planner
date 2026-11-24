@@ -2,6 +2,7 @@
   --color-bg: #0f1117;
   --color-surface: #181b25;
   --color-border: #2a2f2e;
+  --color-edit-input: #1f232f;
 
   --color-text: #c8f1de;
   --color-error-text: #f1c8c8;
@@ -14,13 +15,6 @@
   --color-btn-submit-hover: #5edcae;
   --color-btn-submit-active: #26ae7c;
 
-  /* Variation 1 */
-  /* --color-btn-close: #323850; */
-
-  /* --color-btn-close-hover: #414867; */
-  /* --color-btn-close-active: #2d3248; */
-
-  /* Variation 2, a bit brighter */
   --color-btn-close: #363d60;
 
   --color-btn-close-hover: #434c77;
@@ -376,7 +370,7 @@ tbody tr:focus-visible {
 .plant-details-row textarea {
   flex: 1;
   min-width: 0;
-  background-color: var(--color-surface);
+  background-color: var(--color-edit-input);
   color: var(--color-text);
   border: 3px solid var(--color-border);
   border-radius: 0.3rem;
