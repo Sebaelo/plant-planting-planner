@@ -19,6 +19,6 @@ INSERT INTO categories (
 
 INSERT INTO plants(
     plant_name, amount_to_plant, month_to_plant, planting_advice, category_id
-) VALUES ( 'Basilika', 5, 1, 'Testing, testing, 123!', 1),
-        ('Dahlia', 20, 2, 'Would you believe it if this was another test?', 3),
-        ('Tomat', 3, 1, 'This is another test, for salvia', 2);
+) VALUES ( 'Basilika', 20, 3, 'Förodla inomhus. Fröna bör ligga ytligt på jorden. Låt växa med 25-30cm mellanrum. Håll jorden fuktig. Omplantera gärna nära tomatplantor då de gynnar varandra.', 1),
+        ('Dahlia', 10, 3, 'Förodla inomhus. Plantera på ett djup på ca 5-15cm och ett mellanrum på ca 50-80cm. Vattna sparsamt för att undvika röta', 3),
+        ('Tomat', 3, 2, 'Förodla inomus. Fröna läggs 1-2cm djupt och ett avstånd på ca 20cm. Vid omplantering rekommenderas 1 planta per kruka.', 2);
