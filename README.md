@@ -56,7 +56,7 @@ Success status code: `200 OK`
 `Content-Type: application/json`
 
 **Body**:
-```json
+```jsonc
 {
   "plantName": string,         // Required
   "amountToPlant": int,        // Required and greater than 0
@@ -75,7 +75,7 @@ Success status code: `201 Created`
 `Content-Type: application/json`
 
 **Body**:
-```json
+```jsonc
 {
   "plantName": string,         // Required
   "amountToPlant": int,        // Required and greater than 0
@@ -95,7 +95,7 @@ Success status code: `204 No Content`
 **Endpoint**:
 `GET /api/plants/search?q={query}`
 
-Search matches based on plant name and is case-insensitive.
+Search matches based on plant name and is case-insensitive.  
 Success status code: `200 OK`
 ## Project structure
 ```
