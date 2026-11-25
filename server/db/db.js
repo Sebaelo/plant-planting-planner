@@ -44,7 +44,7 @@ db.exec(`
    -- WHERE NOT EXISTS (SELECT 1 FROM plants WHERE plant_name = 'Dahlia');
 
    -- INSERT INTO plants ( plant_name, amount_to_plant, month_to_plant, planting_advice, category_id)
-   -- SELECT 'Tomat', 3, 2, 'Förodla inomus. Fröna läggs 1-2cm djupt och ett avstånd på ca 20cm. Vid omplantering rekommenderas 1 planta per kruka.', 2
+   -- SELECT 'Tomat', 3, 2, 'Förodla inomhus. Fröna läggs 1-2cm djupt och ett avstånd på ca 20cm. Vid omplantering rekommenderas 1 planta per kruka.', 2
    -- WHERE NOT EXISTS (SELECT 1 FROM plants WHERE plant_name = 'Tomat');
 `);
 
