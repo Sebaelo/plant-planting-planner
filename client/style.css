@@ -13,20 +13,16 @@
   --color-table-hover: #232734;
 
   --color-btn-submit-hover: #5edcae;
-  --color-btn-submit-active: #26ae7c;
 
   --color-btn-close: #363d60;
 
   --color-btn-close-hover: #434c77;
-  --color-btn-close-active: #313756;
 
   --color-btn-edit: #1a2b3b;
   --color-btn-edit-hover: #203549;
-  --color-btn-edit-active: #121f2c;
 
   --color-btn-delete: #3b1a1f;
   --color-btn-delete-hover: #4f2027;
-  --color-btn-delete-active: #35171c;
 }
 
 *,
